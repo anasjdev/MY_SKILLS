@@ -88,6 +88,11 @@ button,a{transition:color .2s,background .2s,transform .2s,border-color .2s}.but
 .civilization-card .project-card-logo img { width:74px; height:92px; image-rendering:pixelated; }
 .voidlog-card .project-card-logo img { width:74px; height:74px; }
 .textbi-card .project-card-logo img { width:52px; height:52px; }
+.minimopdf-card .project-card-logo { background:#f8fafc; }
+.minimopdf-card .project-card-logo img { width:96px; height:96px; }
+.spangrid-card .project-card-logo { background:#09090b; }
+.spangrid-card .project-card-logo img { width:82px; height:82px; }
+.spangrid-card h3 span { color:#3b82f6; }
 @media (max-width:800px) { .projects-section { padding-block:78px 80px; }.projects-heading { align-items:flex-start; }.projects-grid { grid-template-columns:repeat(2,minmax(0,1fr)); } }
 @media (max-width:480px) { .projects-section { padding-block:64px 60px; }.projects-heading { flex-direction:column; gap:8px; }.projects-heading>p { text-align:left; }.projects-grid { grid-template-columns:1fr; gap:14px; }.project-card { padding:14px; }.project-card-content>p:not(.project-kicker) { min-height:0; } }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.marquee-track{animation:none}*,*:before,*:after{transition:none!important}}
